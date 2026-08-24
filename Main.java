@@ -22,6 +22,7 @@ class Student {
 
         System.out.print("Enter Marks: ");
         marks = sc.nextInt();
+        sc.close();
     }
 
     // display() method
@@ -33,6 +34,7 @@ class Student {
         System.out.println("Marks: " + marks);
         System.out.println("----------------------------");
     }
+    
 }
 
 public class Main {
